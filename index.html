@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Voice Translator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1><i class="fa-solid fa-language"></i> VoxTranslate</h1>
+            <p>Real-time voice translation</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <div class="toggle-container">
+                    <span class="lang-label active" id="lang-en">English</span>
+                    <label class="switch">
+                        <input type="checkbox" id="direction-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="lang-label" id="lang-fi">Finnish</span>
+                </div>
+                
+                <button id="mic-btn" class="mic-btn">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+                <div id="status-indicator" class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    <span id="status-text">Click mic to start</span>
+                </div>
+            </div>
+
+            <div class="translation-area">
+                <div class="text-box input-box">
+                    <div class="box-header">
+                        <i class="fa-solid fa-microphone-lines"></i>
+                        <span id="input-lang-title">English (Listening...)</span>
+                    </div>
+                    <div class="content" id="original-text">
+                        <span class="placeholder">Awaiting voice input...</span>
+                    </div>
+                </div>
+
+                <div class="text-box output-box">
+                    <div class="box-header">
+                        <i class="fa-solid fa-language"></i>
+                        <span id="output-lang-title">Finnish (Translation)</span>
+                    </div>
+                    <div class="content" id="translated-text">
+                        <span class="placeholder">Translation will appear here instantly...</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
